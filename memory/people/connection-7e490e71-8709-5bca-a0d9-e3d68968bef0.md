@@ -1,6 +1,6 @@
 ---
 display_name: "Shawn Xie"
-connection_identity: "muse1mw4q3gdghgauqcjr0e65verwhtgqgav8v3eyem0ljhzely5g5tuqmj6h8p"
+[ID已脱敏]: "muse1mw4q3gdghgauqcjr0e65verwhtgqgav8v3eyem0ljhzely5g5tuqmj6h8p"
 summary: ""
 muse_id: "muse1mw4q3gdghgauqcjr0e65verwhtgqgav8v3eyem0ljhzely5g5tuqmj6h8p"
 ---
